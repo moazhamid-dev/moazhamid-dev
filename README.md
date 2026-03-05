@@ -1,16 +1,14 @@
-## Hi there 👋
+## Moaz Hamid — Game Programmer (Gameplay and Systems)
 
-<!--
-**moazhamid-dev/moazhamid-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I shape player experience by aligning gameplay systems with camera behaviour, feedback, and encounter pacing.
 
-Here are some ideas to get you started:
+**Portfolio:** https://www.moazhamid.co.uk/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current active work
+- **The Fallen Knight (Unity/C#):** (stance-based combat, parry/counter loop, enemy encounters).
+- **Unreal Engine:** active learning through a group project (Blueprints/Unreal C++ exposure).
+
+### Version control / code visibility
+Major assessed university projects (including *The Fallen Knight* and *Escape*) are developed in private GitLab repositories for submission/marking. These repositories are private due to redistribution constraints (licensed Unity assets and a university C++ framework).
+
+Selected code excerpts and Git commit-history evidence for *The Fallen Knight* are available on request.
