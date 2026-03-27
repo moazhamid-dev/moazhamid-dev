@@ -9,6 +9,6 @@ I shape player experience by aligning gameplay systems with camera behaviour, fe
 - **Unreal Engine:** active projects (Blueprints/Unreal C++ exposure).
 
 ### Version control / code visibility
-Major assessed university projects (including *The Fallen Knight* and *Escape*, where development continued beyond assessments) are developed in private GitLab repositories for submission/marking. These repositories are private due to redistribution constraints (licensed Unity assets and a university C++ framework).
+Repositries are private due to redistribution constraints (licensed assets).
 
 Selected code excerpts and Git commit-history evidence for *The Fallen Knight* are available on request.
